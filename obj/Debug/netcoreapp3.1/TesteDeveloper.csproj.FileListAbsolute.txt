@@ -1,0 +1,13 @@
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.AssemblyInfoInputs.cache
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.AssemblyInfo.cs
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.csproj.CoreCompileInputs.cache
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\bin\Debug\netcoreapp3.1\TesteDeveloper.exe
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\bin\Debug\netcoreapp3.1\TesteDeveloper.deps.json
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\bin\Debug\netcoreapp3.1\TesteDeveloper.runtimeconfig.json
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\bin\Debug\netcoreapp3.1\TesteDeveloper.runtimeconfig.dev.json
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\bin\Debug\netcoreapp3.1\TesteDeveloper.dll
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\bin\Debug\netcoreapp3.1\TesteDeveloper.pdb
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.dll
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.pdb
+C:\Users\anaob\Downloads\TesteDeveloper-master\TesteDeveloper-master\TesteDeveloper\obj\Debug\netcoreapp3.1\TesteDeveloper.genruntimeconfig.cache
