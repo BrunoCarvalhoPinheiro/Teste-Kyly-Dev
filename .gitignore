@@ -1,0 +1,9 @@
+# Arquivos gerados pelo .NET
+bin/
+obj/
+
+# Configurações do Visual Studio
+.vs/
+
+# Configurações do VS Code
+.vscode/
